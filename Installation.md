@@ -53,3 +53,11 @@
 ## Congrats, you authenticated with the spotify webapi
 
 # Startup and instructions
+
+## To start the main script, click on the cover photo
+
+![](https://imgur.com/ShqPfBD.png)
+
+## To close the main script, double click on the icon in the system tray
+
+![](https://imgur.com/nykHc2K.png)
