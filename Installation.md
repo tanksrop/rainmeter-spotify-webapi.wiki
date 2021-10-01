@@ -1,11 +1,8 @@
 
 # Initial setup
 
-#### For the initial setup, you need to run the guided setup script by clicking the progress bar
-![](https://i.imgur.com/P9DMGcb.png)
 
-
-#### Then you need to head over to https://developer.spotify.com/dashboard/applications and login
+#### You need to head over to https://developer.spotify.com/dashboard/applications and login
 #### After loggin in, you need to create a new app by pressing "create an app"
 ![](https://i.imgur.com/ObrkGcq.png)
 
