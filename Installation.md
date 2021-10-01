@@ -55,9 +55,7 @@
 
 # Startup and instructions
 
-## To start the main script, click on the cover photo
-
-![](https://imgur.com/ShqPfBD.png)
+## The main script will start on load, if you need to restart it for whatever reason, just refresh the skin
 
 ## To close the main script, double click on the icon in the system tray
 
