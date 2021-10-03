@@ -14,7 +14,7 @@
 #### After creating your app, you need to add the redirect uri, to do this, click on edit settings 
 ![](https://i.imgur.com/tpmuKbe.png)
 
-#### Type in this url exactly then click add
+#### Type in this url exactly, including the / at the end, then click add 
 ![](https://imgur.com/GMh6VKY.png)
 
 #### After clicking add, you need to save by clicking save
